@@ -13,9 +13,11 @@
 
 | 仓库 | 内容 | 状态 |
 |------|------|------|
+| [perf-race-lab](https://github.com/holtwood-arena/perf-race-lab) | 性能工程竞赛实验室：Speed Demon / 1BRC / PPC / DIMACS / AHC；数字绑定硬件与证据 | public |
 | [kunpeng-s2-conv](https://github.com/holtwood-arena/kunpeng-s2-conv) | Kunpeng HPC S2：FP32 2D convolution 优化、基线分析、先验调研与分阶段路线 | public |
-| [kunpeng-s3-openfoam](https://github.com/holtwood-arena/kunpeng-s3-openfoam) | Kunpeng S3：OpenFOAM v2606 `simpleFoam` 性能优化工作区 | public |
-| [perf-race-lab](https://github.com/holtwood-arena/perf-race-lab) | 性能工程竞赛实验室：Speed Demon / 1BRC / PPC / DIMACS / AHC | public |
+| [gpumode-vectorsum](https://github.com/holtwood-arena/gpumode-vectorsum) | GPU MODE vectorsum 解题记录：Triton 两阶段归约，成绩绑定 A100 | public |
+| [tensortonic-solutions](https://github.com/holtwood-arena/tensortonic-solutions) | TensorTonic 题解（NumPy / Python） | public |
+| [kunpeng-s3-openfoam](https://github.com/holtwood-arena/kunpeng-s3-openfoam) | Kunpeng S3：OpenFOAM v2606 `simpleFoam` 静态研究，未参赛 | public · 已归档 |
 
 ## 赛事归档结构
 
